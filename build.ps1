@@ -135,6 +135,6 @@ if ($LASTEXITCODE -ne 0) { throw "apksigner failed: $LASTEXITCODE" }
 "----"
 Get-Item $final | Select-Object FullName, Length | Format-List
 "sha256 = " + (Get-FileHash $final -Algorithm SHA256).Hash.ToLower()
-"versionCode = $VersionCode / $versionName = $VersionName"
+"versionCode = $VersionCode / versionName = $VersionName"
 ""
 "next: adb install -r `"$final`""
